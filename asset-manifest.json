@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/viani-palace/static/css/main.274f9d3f.css",
+    "main.js": "/viani-palace/static/js/main.ee0ede8d.js",
+    "static/js/453.dcb021f6.chunk.js": "/viani-palace/static/js/453.dcb021f6.chunk.js",
+    "index.html": "/viani-palace/index.html",
+    "main.274f9d3f.css.map": "/viani-palace/static/css/main.274f9d3f.css.map",
+    "main.ee0ede8d.js.map": "/viani-palace/static/js/main.ee0ede8d.js.map",
+    "453.dcb021f6.chunk.js.map": "/viani-palace/static/js/453.dcb021f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.274f9d3f.css",
+    "static/js/main.ee0ede8d.js"
+  ]
+}
